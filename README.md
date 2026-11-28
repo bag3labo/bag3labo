@@ -31,10 +31,9 @@ Agents, open models and pictures, with as few moving parts as the job allows.
 - **[open-decisions](https://github.com/bag3labo/open-decisions)** ![stars](https://img.shields.io/github/stars/bag3labo/open-decisions?style=flat-square&label=%E2%98%85&labelColor=3F2A1C&color=6C5C9C)
   Choices, yes/no probabilities, scores and gates, read from a model's next-token labels instead of generated.
   Demos: agent routing and Tetris on Qwen3-VL-4B, run locally.
-- **[MOSS CharRef](https://github.com/bag3labo/MOSS-Image-CharRef-PoC)** ![stars](https://img.shields.io/github/stars/bag3labo/MOSS-Image-CharRef-PoC?style=flat-square&label=%E2%98%85&labelColor=3F2A1C&color=6C5C9C)
-  An early edit LoRA for MOSS-Image Base: give it a character, describe a new scene. Also on
-  [Hugging Face](https://huggingface.co/pleiades7/MOSS-Image-CharRef-PoC) and
-  [Civitai](https://civitai.com/models/3011337/moss-image-charref-early-experiment).
+- **[MOSS CharRef v2](https://github.com/bag3labo/moss-image-edit-charref-v2)** ![stars](https://img.shields.io/github/stars/bag3labo/moss-image-edit-charref-v2?style=flat-square&label=%E2%98%85&labelColor=3F2A1C&color=6C5C9C)
+  A character reference LoRA for MOSS-Image SFT: give it one picture of an anime character, describe a new
+  scene. Comes with its ComfyUI node and workflows, including an 8-step Turbo one.
 - **[Simply Art Viewer](https://github.com/bag3labo/simply-art-viewer)** ![stars](https://img.shields.io/github/stars/bag3labo/simply-art-viewer?style=flat-square&label=%E2%98%85&labelColor=3F2A1C&color=6C5C9C)
   Folders become collections: a justified mosaic, a click-zone viewer and a rail. Node and vanilla JS, with a
   signed Windows app.
