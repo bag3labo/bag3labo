@@ -33,7 +33,8 @@ Agents, open models and pictures, with as few moving parts as the job allows.
   Demos: agent routing and Tetris on Qwen3-VL-4B, run locally.
 - **[MOSS CharRef v2](https://github.com/bag3labo/moss-image-edit-charref-v2)** ![stars](https://img.shields.io/github/stars/bag3labo/moss-image-edit-charref-v2?style=flat-square&label=%E2%98%85&labelColor=3F2A1C&color=6C5C9C)
   A character reference LoRA for MOSS-Image SFT: give it one picture of an anime character, describe a new
-  scene. Comes with its ComfyUI node and workflows, including an 8-step Turbo one.
+  scene. Comes with its ComfyUI node and workflows, including an 8-step Turbo one. Also on
+  [Hugging Face](https://huggingface.co/pleiades7/moss-image-edit-charref-v2).
 - **[Simply Art Viewer](https://github.com/bag3labo/simply-art-viewer)** ![stars](https://img.shields.io/github/stars/bag3labo/simply-art-viewer?style=flat-square&label=%E2%98%85&labelColor=3F2A1C&color=6C5C9C)
   Folders become collections: a justified mosaic, a click-zone viewer and a rail. Node and vanilla JS, with a
   signed Windows app.
